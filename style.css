@@ -2,8 +2,8 @@
   --bg:#0D0F1A; --surface:#151829; --line:#232740; --line-strong:#3A3F5E;
   --text:#F3EFE6; --muted:#9EA2BC; --ink-soft:#C9CBDB;
   --gold:#D9B56B; --gold-ink:#1A1405; --violet:#8B7CF6;
-  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
-  --sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --serif:"Anton",Impact,"Arial Narrow",sans-serif;
+  --sans:"Poppins",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   color-scheme:dark;
 }
 :root[data-theme="light"]{
@@ -130,3 +130,12 @@ h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.2vw,38px);lin
   .wrap{width:calc(100% - 40px)}
 }
 @media print{.nav,#space,.theme{display:none}}
+
+
+h1, h2, h3, .brand, .facts dt, .mail {
+  font-weight: 400;
+  letter-spacing: .01em;
+}
+h1, h2 { text-transform: uppercase; }
+h1 { font-size: clamp(40px, 6vw, 84px); line-height: 1.06; }
+.skills h3 { font-family: var(--sans); text-transform: none; letter-spacing: 0; }
